@@ -1,0 +1,4 @@
+#!/bin/sh
+# Check the exact staged tree before any automatic publisher commits.
+set -eu
+exec node .github/checks/phone.cjs --staged
