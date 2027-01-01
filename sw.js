@@ -1,5 +1,5 @@
 // bump CACHE to force clients to pick up a new shell
-const CACHE = "packet-20261231195639";
+const CACHE = "packet-20270101052340";
 const SHELL = ["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-180.png", "landing-logo.png"];
 const PAGES = ["desk/", "review/"].map(path => new URL(path, self.registration.scope).href);
 self.addEventListener("install", e => { self.skipWaiting();
